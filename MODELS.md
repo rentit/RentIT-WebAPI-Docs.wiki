@@ -214,3 +214,24 @@
         Public Property Amount As Double  
      End Class  
 
+     Public Class SupplierClass  
+        Public Property ID As Integer  
+        Public Property Code As String  
+        Public Property Name As String  
+        Public Property PrepaidCardEnabled As Boolean  
+        Public Property PrepaidCardAccepted As Boolean  
+        Public Property LogoUrl As String  
+        Public Property Reviews As Reviews  
+     End Class  
+
+     Public Class Reviews
+        Public Property NumReviews As Integer  
+        Public Property OverallReview As Double  
+        Public Property IsTotal As Boolean  
+        Public Property LocationID As Integer  
+     End Class
+
+
+
+
+
