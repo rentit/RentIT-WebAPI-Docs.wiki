@@ -8,27 +8,35 @@ The Web API allows to have the information for availability and reservation in a
 
 With these features it is easy to integrate the data supplied by Rent.it on your own website, in order to personalize them with your personal look and feel and always under your own URL.
 
-The features currently present on the system are the following:
+The features currently present on the system are the following:  
+
+> General
 * [[Currencies List|Currencies-List]]
 * [[Languages List|Languages-List]]
 * [[Driver Countries List|Driver-Countries-List]]
 * [[Phone Codes List|Phone-Codes-List]]
+* [[Web API Info|Web-API-Info]]
+
+> Locations
 * [[Countries Enabled List|Countries-Enabled-List]]
 * [[Locations Enabled List|Locations-Enabled-List]]
 * [[Locations Enabled By Country List|Locations-Enabled-By-Country-List]]
 * [[Locations Enabled By IATA List|Locations-Enabled-By-IATA-List]]
 * [[Locations Enabled For Drop Off List|Locations-Enabled-For-Drop-Off-List]]
 * [[Location Details|Location-Details]]
+
+> Quotes
 * [[Quote Create|Quote-Create]]
 * [[Quote Create And Load|Quote-Create-And-Load]]
 * [[Quote Load|Quote-Load]]
 * [[Quote Load Single Rate|Quote-Load-Single-Rate]]
 * [[Quote Check|Quote-Check]]
 * [[Supplier Rating|Supplier-Rating]]
+
+> Users and Drivers
 * ...
 * ...
 * ...
-* [[Web API Info|Web-API-Info]]
 
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
