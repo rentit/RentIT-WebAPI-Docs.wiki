@@ -11,4 +11,7 @@ Returns **List(of Language)**
         Public Property Code As String  
         Public Property Name As String  
         Public Property Culture As String  
-     End Class 
+     End Class  
+
+**Errors**  
+>HttpStatus **400** | **Authentication Error**  
