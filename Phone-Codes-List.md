@@ -6,13 +6,7 @@ Required parameter
 Endpoint: https://webapi.rent.it/api-ri/PhoneCodes/  
 Usage example:  <https://webapi.rent.it/api-ri/PhoneCodes/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&Language=IT>
 
-Returns **List(of PhoneCode)**  
-
-     Public Class PhoneCode  
-        Public Property ISOAlpha2 As String  
-        Public Property Name As String  
-        Public Property PhoneCode As String  
-     End Class  
+Returns **List(of PhoneCode)** (see [[MODELS|MODELS]])  
 
 **Errors**  
 >HttpStatus **400** | **Authentication Error**  
