@@ -20,4 +20,4 @@ Returns **Quote** (see [[MODELS|MODELS]])
 **Errors**  
 >HttpStatus **400** | **Authentication Error**  
 
->Quote.Status = **QuoteStatus.Error** | See Quote.ErrorsList for details
+>Quote.**Status** = **QuoteStatus.Error** | See Quote.**ErrorsList** for details
