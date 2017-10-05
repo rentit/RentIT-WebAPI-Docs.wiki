@@ -199,5 +199,18 @@
         Public Property Description As String  
      End Class  
 
+     Public Class TotalRateClass  
+        Public Property TotalAmount As AmountClass  
+        Public Property CreditCardCharge As AmountClass  
+        Public Property Deposit As AmountClass  
+        Public Property ExcessCDW As AmountClass  
+        Public Property ExcessTPW As AmountClass  
+        Public Property Prepaid As Boolean  
+        Public Property NetRate As AmountClass  
+     End Class  
 
+     Public Class AmountClass  
+        Public Property Currency As String  
+        Public Property Amount As Double  
+     End Class  
 
