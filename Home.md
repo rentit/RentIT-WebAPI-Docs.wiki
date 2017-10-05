@@ -28,4 +28,4 @@ The features currently present on the system are the following:
 
 PLEASE NOTE: Countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
-In case of errors the description of the errors found will be returned in a XML file.
+In case of errors the description of the errors found will be returned as Http Response Exception.
