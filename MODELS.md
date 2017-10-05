@@ -224,13 +224,57 @@
         Public Property Reviews As Reviews  
      End Class  
 
-     Public Class Reviews
+     Public Class Reviews  
         Public Property NumReviews As Integer  
         Public Property OverallReview As Double  
         Public Property IsTotal As Boolean  
         Public Property LocationID As Integer  
-     End Class
+     End Class  
 
+     Public Class VehicleCharge  
+        Public Property Purpose As String  
+        Public Property Description As String  
+        Public Property TaxInclusive As Boolean  
+        Public Property IncludedInRate As Boolean  
+     End Class  
+
+     Public Class Insurance  
+        Public Property InsuranceEngine  
+        Public Property SupplierCode As String  
+        Public Property EquipmentTypeID As Long  
+        Public Property AccountID As Integer  
+        Public Property Seller As String  
+        Public Property Name As String  
+        Public Property IsInsurance As Boolean  
+        Public Property IsWithExcess As Boolean  
+        Public Property IsReducedExcess As Boolean  
+        Public Property IsCanceledExcess As Boolean  
+        Public Property IsWithoutExcludedParts As Boolean  
+        Public Property TermsUrl As String  
+        Public Property Description As String  
+        Public Property AmountBase As AmountClass  
+        Public Property AmountCommission As AmountClass  
+        Public Property AmountTotal As AmountClass  
+        Public Property AmountTax As AmountClass  
+     End Class  
+
+     Public Enum InsuranceEngine  
+        Unknown = 0  
+        Insurer = 1  
+        Renter = 2  
+     End Enum  
+
+     Public Class Optional  
+        Public Property SupplierCode As String  
+        Public Property EquipmentTypeID As Long  
+        Public Property Name As String  
+        Public Property IsInsurance As Boolean  
+        Public Property MaxElement As Integer  
+        Public Property Description As String  
+        Public Property AmountBase As AmountClass  
+        Public Property AmountCommission As AmountClass  
+        Public Property AmountTotal As AmountClass  
+     End Class  
 
 
 
