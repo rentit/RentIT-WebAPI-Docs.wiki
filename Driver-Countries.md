@@ -12,7 +12,7 @@ Returns **List(of Country)**
         Public Property ISOAlpha2 As String  
         Public Property Name As String  
         Public Property ID As Integer  
-        Public Property OriginalName    
+        Public Property OriginalName As String  
         Public Property IsUECountry As Boolean  
         Public Property LocationCount As Integer  
      End Class 
