@@ -156,9 +156,48 @@
         RaggiungibileConNavettaAPagamento = 4  //Office reachable by shuttle bus with fee
      End Enum  
 
+     Public Class VehicleClass
+        Public Property Acriss As String  
+        Public Property Type As String  
+        Public Property Automatic As Boolean  
+        Public Property AC As Boolean  
+        Public Property Passengers As Integer  
+        Public Property Luggages As Integer  
+        Public Property WinterTyresIncluded As Boolean  
+        Public Property SnowChainsIncluded As Boolean  
+        Public Property RoadTaxIncluded As Boolean  
+        Public Property UnlimitedMileage As Boolean  
+        Public Property KmsIncluded As Integer  
+        Public Property FuelPolicy As FuelPolicy  
+        Public Property Vehicles As String  
+        Public Property PhotoUrl As String  
+        Public Property AcrissGroup As List(Of AcrissFamily)  
+        Public Property SampleVehicles As List(Of SampleVehicle)  
+     End Class  
 
+     Public Enum FuelPolicy  
+        Unknown = 0  
+        FullToFull = 1  
+        FullToEmpty = 2  
+        EmptyToEmpty = 3  
+        HalfToEmpty = 4  
+        QuarterToEmpty = 5  
+        HalfToHalf = 6  
+        QuarterToQuarter = 7  
+        PrepaidFullToFull = 8  
+        PrepaidFullToEmpty = 9  
+     End Enum  
 
+     Public Class AcrissFamily  
+        Public Property ID As Integet  
+        Public Property Name As String  
+     End Class
 
+     Public Class SampleVehicle  
+        Public Property ID As Integer  
+        Public Property Name As String  
+        Public Property Description As String  
+     End Class  
 
 
 
