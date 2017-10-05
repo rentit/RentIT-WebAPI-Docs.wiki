@@ -5,12 +5,7 @@ Required parameter
 Endpoint: https://webapi.rent.it/api-ri/Currencies/  
 Usage example:  <https://webapi.rent.it/api-ri/Currencies/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f>
 
-Returns **List(of Currency)**  
-
-     Public Class Currency  
-        Public Property Code As String  
-        Public Property Name As String  
-     End Class 
+Returns **List(of Currency)**  (see [[MODELS|MODELS]])  
 
 **Errors**  
 >HttpStatus **400** | **Authentication Error**  
