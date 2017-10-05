@@ -10,9 +10,9 @@ With these features it is easy to integrate the data supplied by Rent.it on your
 
 The features currently present on the system are the following:
 * [[Currencies List|Currencies-List]]
+* [[Languages List|Languages-List]]
+* [[Driver Countries List|Driver-Countries-List]]
 * Enabled Countries List
-* Iso 2 Country Codes List
-* Enabled Languages List
 * Enabled Locations List
 * Enabled Locations List by Country
 * Enabled Drop Off Locations List by Rental Location
