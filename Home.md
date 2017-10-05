@@ -9,7 +9,7 @@ The Web API allows to have the information for availability and reservation in a
 With these features it is easy to integrate the data supplied by Rent.it on your own website, in order to personalize them with your personal look and feel and always under your own URL.
 
 The features currently present on the system are the following:
-* [[Enabled Currencies List|Enabled-Currencies-List]]
+* [[Currencies List|Currencies-List]]
 * Enabled Countries List
 * Iso 2 Country Codes List
 * Enabled Languages List
