@@ -15,4 +15,7 @@ Returns **List(of Country)**
         Public Property OriginalName As String  
         Public Property IsUECountry As Boolean  
         Public Property LocationCount As Integer  
-     End Class 
+     End Class  
+
+**Errors**  
+>HttpStatus **400** | **Authentication Error**  
