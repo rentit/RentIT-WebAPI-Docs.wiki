@@ -14,6 +14,7 @@ The features currently present on the system are the following:
 * [[Driver Countries List|Driver-Countries-List]]
 * [[Phone Codes List|Phone-Codes-List]]
 * [[Countries Enabled List|Countries-Enabled-List]]
+* [[Locations Enabled List|Locations-Enabled-List]]
 * Enabled Locations List
 * Enabled Locations List by Country
 * Enabled Drop Off Locations List by Rental Location
