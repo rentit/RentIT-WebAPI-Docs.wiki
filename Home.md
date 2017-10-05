@@ -24,7 +24,7 @@ The features currently present on the system are the following:
 * Send User Password
 * Create a Driver in the System
 * Create a Reservation
-* Error codes
+* [Web API Info](https://github.com/rentit/RentIT-WebAPI-Docs/wiki/Web-API-Info)
 
 PLEASE NOTE: Countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
