@@ -31,3 +31,6 @@ Usage example:  <https://webapi.rent.it/api-ri/ApiVersion/referer/?ClientId=12&A
 **RemoteIP**  
 Endpoint: https://webapi.rent.it/api-ri/ApiVersion/remoteip/  
 Usage example:  <https://webapi.rent.it/api-ri/ApiVersion/remoteip/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f>
+
+**Errors**  
+>HttpStatus **400** | **Authentication Error**  
