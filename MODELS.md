@@ -1,4 +1,22 @@
-Models used in response
+     Public Class Currency  
+        Public Property Code As String  
+        Public Property Name As String  
+     End Class 
+
+
+     Public Class Language
+        Public Property Code As String  
+        Public Property Name As String  
+        Public Property Culture As String  
+     End Class  
+
+
+     Public Class PhoneCode  
+        Public Property ISOAlpha2 As String  
+        Public Property Name As String  
+        Public Property PhoneCode As String  
+     End Class  
+
 
      Public Class Country  
         Public Property ISOAlpha2 As String  
@@ -8,6 +26,7 @@ Models used in response
         Public Property IsUECountry As Boolean  
         Public Property LocationCount As Integer  
      End Class   
+
 
      Public Class Location  
         Public Property ID As String  
@@ -19,11 +38,13 @@ Models used in response
         Public Property GeoCoordinates As New GeoCoordinatesClass  
      End Class  
 
+
      Public Class LocationType  
         Public Property Code As LocationCode  
         Public Property Name As String  
         Public Property SortOrder As Integer  
      End Class  
+
 
      Public Enum LocationCode  
         Unknown = 0  
@@ -33,7 +54,10 @@ Models used in response
         City = 4  
      End Enum  
 
+
      Public Class GeoCoordinatesClass  
         Public Property Latitude As Double  
         Public Property Longitude As Double  
      End Class  
+
+
