@@ -1,17 +1,17 @@
-Welcome to the RentIT-WebAPI-Docs wiki.
+Welcome to the RentIT-WebAPI-Docs wiki.  
 
-Revision: **1.0.1**
-Date: **2017-10-05**
-Author: **Antonello Franzil**
+Revision: **1.0.1**  
+Date: **2017-10-05**  
+Author: **Antonello Franzil**  
 
 The Web API allows to have the information for availability and reservation in a flexible and interoperable format.
 
 With these features it is easy to integrate the data supplied by Rent.it on your own website, in order to personalize them with your personal look and feel and always under your own URL.
 
 The features currently present on the system are the following:
+* [[Enabled Currencies List|Enabled-Currencies-List]]
 * Enabled Countries List
 * Iso 2 Country Codes List
-* Enabled Currencies List
 * Enabled Languages List
 * Enabled Locations List
 * Enabled Locations List by Country
@@ -24,8 +24,8 @@ The features currently present on the system are the following:
 * Send User Password
 * Create a Driver in the System
 * Create a Reservation
-* [Web API Info](https://github.com/rentit/RentIT-WebAPI-Docs/wiki/Web-API-Info)
+* [[Web API Info|Web-API-Info]]
 
-PLEASE NOTE: Countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
+PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
 In case of errors the description of the errors found will be returned as Http Response Exception.
