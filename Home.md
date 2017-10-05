@@ -15,9 +15,9 @@ The features currently present on the system are the following:
 * [[Phone Codes List|Phone-Codes-List]]
 * [[Countries Enabled List|Countries-Enabled-List]]
 * [[Locations Enabled List|Locations-Enabled-List]]
-* Enabled Locations List
-* Enabled Locations List by Country
-* Enabled Drop Off Locations List by Rental Location
+* [[Locations Enabled By Country List|Locations-Enabled-By-Country-List]]
+* [[Locations Enabled By IATA List|Locations-Enabled-By-IATA-List]]
+* [[Locations Enabled For Drop Off List|Locations-Enabled-For-Drop-Off-List]]
 * Rates and Availability List
 * Retrieve a Rate
 * Create a New Customer in the System
