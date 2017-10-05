@@ -11,3 +11,6 @@ Returns **List(of Currency)**
         Public Property Code As String  
         Public Property Name As String  
      End Class 
+
+**Errors**  
+>HttpStatus **400** | **Authentication Error**  
