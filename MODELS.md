@@ -127,6 +127,35 @@
         Public Property Optionals As List(Of Optional)  
      End Class  
 
+     Public Enum RateStatus  
+        Unknown = 0  
+        Available = 1  
+        OnRequest = 2  
+        Unavailable = 3  
+     End Enum  
+
+     Public Enum ViaggioALasciare  //OneWay  
+        NonApplicabile = 0  //not applicable  
+        Incluso = 1  //Included  
+        NonIncluso = 2  //Not Included  
+        NonDeterminato = 3  //Unknown  
+     End Enum  
+
+     Public Class Office  
+        Public Property OfficeType As UfficioIndirizzoTipo  
+        Public Property OfficeTypeName As String  
+        Public Property Name As String  
+        Public Property Info As String  
+     End Class  
+
+     Public Enum UfficioIndirizzoTipo  //OfficeType
+        IndirizzoEsatto = 0  //  Desk in Terminal (if location at airport)  
+        RaggiungibileAPiedi = 1  //External office, within walking distance
+        RaggiungibileConNavetta = 2  //External office, reacheable by shuttle bus
+        ConsegnaSuPrenotazione = 3  //Meet and greet  
+        RaggiungibileConNavettaAPagamento = 4  //Office reachable by shuttle bus with fee
+     End Enum  
+
 
 
 
