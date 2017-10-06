@@ -1,0 +1,15 @@
+Required parameter  
+* **ClientId**  _identification code assigned to the partner_
+* **APIKey**  _public key assigned to the partner_
+* **ConsumerIP**  _customer IP address_
+* **User**  _User object (see [[MODELS|MODELS]])_
+
+Endpoint: https://webapi.rent.it/api-ri/Users/Create/  
+Usage example: require Http POST  
+
+Returns **Integer** new User ID  
+
+**Errors**  
+>HttpStatus **400** | **Client Authentication Error**  
+>HttpStatus **400** | **User Is Nothing**  
+>Return **Integer <1** | **User create error**  
