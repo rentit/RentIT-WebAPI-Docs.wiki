@@ -1,7 +1,7 @@
 Welcome to the RentIT-WebAPI-Docs wiki.  
 
-Revision: **0.9.1 [BETA]**  
-Date: **2017-10-05**  
+Revision: **0.9.2 [BETA]**  
+Date: **2017-10-06**  
 Author: **Antonello Franzil**  
 
 The Web API allows to have the information for availability and reservation in a flexible and interoperable format.
@@ -39,6 +39,9 @@ The features currently present on the system are the following:
 * [[User Create|User-Create]]
 * [[User Update|User-Update]]
 * [[User Send Password|User-Send-Password]]
+* [[Driver Load|Driver-Load]]
+* [[Driver Load Last|Driver-Load-Last]]
+* [[Driver Create|Driver-Create]]
 
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
