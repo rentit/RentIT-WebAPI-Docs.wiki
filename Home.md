@@ -34,9 +34,11 @@ The features currently present on the system are the following:
 * [[Supplier Rating|Supplier-Rating]]
 
 > Users and Drivers
-* ...
-* ...
-* ...
+* [[User Authenticate|User-Authenticate]]
+* [[User Load|User-Load]]
+* [[User Create|User-Create]]
+* [[User Update|User-Update]]
+* [[User Send Password|User-Send-Password]]
 
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
