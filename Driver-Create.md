@@ -1,0 +1,14 @@
+Required parameter  
+* **ClientId**  _identification code assigned to the partner_
+* **APIKey**  _public key assigned to the partner_
+* **Driver**  _Driver object (see [[MODELS|MODELS]])_
+
+Endpoint: https://webapi.rent.it/api-ri/Drivers/Create/  
+Usage example: require Http POST  
+
+Returns **Integer** new Driver ID  
+
+**Errors**  
+>HttpStatus **400** | **Client Authentication Error**  
+>HttpStatus **400** | **Driver Is Nothing**  
+>Return **Integer <1** | **Driver create error**  
