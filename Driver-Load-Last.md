@@ -4,7 +4,7 @@ Required parameter
 * **UserID**  _User ID_
 
 Endpoint: https://webapi.rent.it/api-ri/Drivers/Load/  
-Usage example:  <https://webapi.rent.it/api-ri/Drivers/Load/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&UserID=0>
+Usage example:  <https://webapi.rent.it/api-ri/Drivers/Load/?ClientId=12&APIKey=InsertAPIKeyHere&UserID=0>
 
 Returns **Driver** (see [[MODELS|MODELS]])  
 
