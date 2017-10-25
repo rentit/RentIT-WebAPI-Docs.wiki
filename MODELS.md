@@ -309,14 +309,12 @@
         Public Property Type As AccountType  
      End Class  
 
-
      Public Enum AccountType
         Unknown = 0
         Personal = 1
         Company = 2
-        SoleProprietorship = 3
+        SoleProprietorship = 3  //Only for Italy
      End Enum
-
 
      Public Class Driver
         Public Property ID As Integer  
