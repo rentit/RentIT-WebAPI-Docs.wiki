@@ -291,4 +291,41 @@
         Public Property AverageRating As Double  
      End Class  
 
+     Public Class User
+        Public Property ID As Integer  
+        Public Property UniqueID As String  
+        Public Property Email As String  
+        Public Property FirstName As String  
+        Public Property LastName As String  
+        Public Property Address As String  
+        Public Property City As String  
+        Public Property ZIP As String  
+        Public Property CountryCode As String  
+        Public Property Language As String  
+        Public Property FiscalCode As String  
+        Public Property VAT As String  
+        Public Property Phone As String  
+        Public Property Active As Boolean  
+        Public Property Type As AccountType  
+     End Class  
 
+
+     Public Enum AccountType
+        Unknown = 0
+        Personal = 1
+        Company = 2
+        SoleProprietorship = 3
+     End Enum
+
+
+     Public Class Driver
+        Public Property ID As Integer  
+        Public Property UserID As Integer  
+        Public Property LastName As String  
+        Public Property FirstName As String  
+        Public Property BirthPlace As String  
+        Public Property BirthDate As Date  
+        Public Property CountryCode As String  
+        Public Property Language As String  
+        Public Property Phone As String  
+     End Class  
