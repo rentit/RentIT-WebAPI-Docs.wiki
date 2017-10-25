@@ -4,7 +4,7 @@ Required parameter
 * **Language**  _used language (see [[Languages List|Languages-List]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Locations/All/  
-Usage example:  <https://webapi.rent.it/api-ri/Locations/All/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&Language=IT>
+Usage example:  <https://webapi.rent.it/api-ri/Locations/All/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
 
 Returns **List(of Location)** (see [[MODELS|MODELS]])  
 
