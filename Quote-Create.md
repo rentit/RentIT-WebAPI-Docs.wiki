@@ -13,7 +13,7 @@ Required parameter
 * **Currency** _Used Currency - Default: (see [[Currencies List|Currencies-List]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Quote/Create/  
-Usage example:  <https://webapi.rent.it/api-ri/Quote/Create/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&Language=IT&RemoteIP=127.0.0.1&CountryID=1&PickUpLocationID=RI-4&PickUpDate=2017-11-10T10:00:00&DropOffLocationID=RI-4&DropOffDate=2017-11-14T10:00:00&DriverCountryCode=IT&DriverAge=30&Currency=EUR>
+Usage example:  <https://webapi.rent.it/api-ri/Quote/Create/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT&RemoteIP=127.0.0.1&CountryID=1&PickUpLocationID=RI-4&PickUpDate=2017-11-10T10:00:00&DropOffLocationID=RI-4&DropOffDate=2017-11-14T10:00:00&DriverCountryCode=IT&DriverAge=30&Currency=EUR>
 
 Returns **QuoteReference** (see [[MODELS|MODELS]])  
 
