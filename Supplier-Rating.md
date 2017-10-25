@@ -5,7 +5,7 @@ Required parameter
 * **{SupplierID}** _ID of the Supplier_
 
 Endpoint: https://webapi.rent.it/api-ri/Quote/SupplierRating/{SupplierID}/  
-Usage example:  <https://webapi.rent.it/api-ri/Quote/SupplierRating/293/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&Language=IT>
+Usage example:  <https://webapi.rent.it/api-ri/Quote/SupplierRating/293/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
 
 Returns **RatingAziendaFull** (see [[MODELS|MODELS]])  
 
