@@ -7,7 +7,7 @@ Required parameter
 * **{RateTS}**  _Value from QuoteReference.RateTS_
 
 Endpoint: https://webapi.rent.it/api-ri/Quote/Check/{RateID}/{RateTS}/  
-Usage example:  <https://webapi.rent.it/api-ri/Quote/Check/eaadcff2979452b04a673e4e5a906285/20170914115719/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f>
+Usage example:  <https://webapi.rent.it/api-ri/Quote/Check/eaadcff2979452b04a673e4e5a906285/20170914115719/?ClientId=12&APIKey=InsertAPIKeyHere>
 
 Returns **Boolean**
 
