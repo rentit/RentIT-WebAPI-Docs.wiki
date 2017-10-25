@@ -5,7 +5,7 @@ Required parameter
 * **{CountryID}**  _ID of the country (see [[Countries Enabled List|Countries-Enabled-List]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Locations/Country/{CountryID}/  
-Usage example:  <https://webapi.rent.it/api-ri/Locations/Country/1/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&Language=IT>
+Usage example:  <https://webapi.rent.it/api-ri/Locations/Country/1/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
 
 Returns **List(of Location)** (see [[MODELS|MODELS]])  
 
