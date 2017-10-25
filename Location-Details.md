@@ -5,7 +5,7 @@ Required parameter
 * **{LocationID}** _ID of the Location (see [[Locations Enabled List|Locations-Enabled-List]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Locations/Details/{LocationID}/  
-Usage example:  <https://webapi.rent.it/api-ri/Locations/Details/RI-1/?ClientId=12&APIKey=21313d4f-592c-f9aa-8e55-01e929fdd74f&Language=IT>
+Usage example:  <https://webapi.rent.it/api-ri/Locations/Details/RI-1/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
 
 Returns **Location** (see [[MODELS|MODELS]])  
 
