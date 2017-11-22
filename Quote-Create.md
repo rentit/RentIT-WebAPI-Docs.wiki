@@ -11,9 +11,10 @@ Required parameter
 * **DriverCountryCode** _ISOAlpha2 code of the driver's country of residence (see [[Driver Countries List|Driver-Countries-List]])_
 * **DriverAge** _Driver's age at the time of the PickUp_
 * **Currency** _Used Currency - Default: (see [[Currencies List|Currencies-List]])_
+* **UserID** _UserID if available, set to 0 if not available_
 
 Endpoint: https://webapi.rent.it/api-ri/Quote/Create/  
-Usage example:  <https://webapi.rent.it/api-ri/Quote/Create/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT&RemoteIP=127.0.0.1&CountryID=1&PickUpLocationID=RI-4&PickUpDate=2017-11-10T10:00:00&DropOffLocationID=RI-4&DropOffDate=2017-11-14T10:00:00&DriverCountryCode=IT&DriverAge=30&Currency=EUR>
+Usage example:  <https://webapi.rent.it/api-ri/Quote/Create/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT&RemoteIP=127.0.0.1&CountryID=1&PickUpLocationID=RI-4&PickUpDate=2017-11-10T10:00:00&DropOffLocationID=RI-4&DropOffDate=2017-11-14T10:00:00&DriverCountryCode=IT&DriverAge=30&Currency=EUR&UserID=0>
 
 Returns **QuoteReference** (see [[MODELS|MODELS]])  
 
