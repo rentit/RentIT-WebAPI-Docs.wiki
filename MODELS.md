@@ -66,6 +66,15 @@
          Public Property Message As String  
      End Class  
 
+     Public Class ClientConfig  
+        Public Property ID As Integer  
+        Public Property Name As String  
+        Public Property InsuranceMandatory As Boolean  
+        Public Property ShowBrand As Boolean  
+        Public Property ShowCoupon As Boolean  
+        Public Property NewsletterSubscribe As Boolean  
+     End Class  
+
      Public Class Quote  
          Public Property Status As QuoteStatus  
          Public Property Currency As String  
@@ -88,15 +97,6 @@
         Error = 1  
         Success = 2  
      End Enum  
-
-     Public Class ClientConfig  
-        Public Property ID As Integer  
-        Public Property Name As String  
-        Public Property InsuranceMandatory As Boolean  
-        Public Property ShowBrand As Boolean  
-        Public Property ShowCoupon As Boolean  
-        Public Property NewsletterSubscribe As Boolean  
-     End Class  
 
      Public Class QuoteDriver  
         Public Property Age As Integer  
@@ -199,6 +199,11 @@
         Public Property Description As String  
      End Class  
 
+     Public Class AmountClass  
+        Public Property Currency As String  
+        Public Property Amount As Double  
+     End Class  
+
      Public Class TotalRateClass  
         Public Property TotalAmount As AmountClass  
         Public Property CreditCardCharge As AmountClass  
@@ -207,11 +212,6 @@
         Public Property ExcessTPW As AmountClass  
         Public Property Prepaid As Boolean  
         Public Property NetRate As AmountClass  
-     End Class  
-
-     Public Class AmountClass  
-        Public Property Currency As String  
-        Public Property Amount As Double  
      End Class  
 
      Public Class SupplierClass  
@@ -328,7 +328,7 @@
         Public Property Phone As String  
      End Class  
 
-     Public Enum ReservationStatus
+     Public Enum ReservationStatus  
         Unknown = 0  
         Confirmed = 1  
         Unconfirmed = 2  
@@ -354,5 +354,66 @@
         Public Property LengthOfRental As Int32  
         Public Property VLogWebSessionID As String 'Rent.it internal use  
         Public Property SystemNotes As String 'Rent.it internal use  
-   End Class  
+     End Class  
 
+     Public Class BookingResponse  
+        Public Property Reference As QuoteReference  
+        Public Property BookingID As Int32  
+        Public Property BookingCheckCode As String  
+        Public Property BookingEngine As String  
+        Public Property BookingStatus As ReservationStatus  
+        Public Property CreditCardCharge As AmountClass  
+        Public Property ConfirmationNumber As String  
+        Public Property BookingDate As Date  
+        Public Property PickUpDate As Date  
+        Public Property DropOffDate As Date  
+        Public Property InsuranceRequired As Boolean  
+        Public Property ClientConfig As ClientConfig  
+        Public Property Language As String  
+        Public Property LengthOfRental As Int32  
+        Public Property CreditCardPaymentURL As String  
+        Public Property PaypalPaymentURL As String  
+        Public Property InsuranceRate As InsuranceRate  
+        Public Property AdditionalInfo As BookingAdditionalInfo  
+     End Class  
+
+     Public Class InsuranceRate  
+        Public Property AccountID As Int64  
+        Public Property AgentGUID As String  
+        Public Property TerritoryID As Int32  
+        Public Property ProductID As Int32  
+        Public Property GrossPremium As Double  
+        Public Property Tax As Double  
+        Public Property InsuranceAgentCommission As Double  
+        Public Property ISOCurrency As String  
+        Public Property ISOCountry As String  
+        Public Property Drivers As Int32  
+        Public Property QuoteRef As Int32  
+        Public Property InsurerType As Insurer  
+        Public ReadOnly Property TotalCost As Double  
+     End Class  
+
+     Public Enum Insurer  
+        Unknown = 0  
+        Questor = 1  
+        Allianz = 2  
+        RentalCover = 3  
+     End Enum  
+
+     Public Class BookingAdditionalInfo
+        Public Property CountryCode As String  
+        Public Property FlightNumber As String  
+        Public Property UserID As Int32  
+        Public Property DriverID As Int32  
+        Public Property DriverAge As Int32  
+        Public Property DriverCountry As String  
+        Public Property PickUpOffice As Office  
+        Public Property DropOffOffice As Office  
+        Public Property Supplier As SupplierClass  
+        Public Property Vehicle As VehicleClass  
+        Public Property InsurancePurchased As Boolean  
+        Public Property TotalRate As TotalRateClass  
+        Public Property OptionalsNotIncludedInPrice As Boolean  
+        Public Property TermsURL As String  
+        Public Property VoucherURL As String  
+     End Class  
