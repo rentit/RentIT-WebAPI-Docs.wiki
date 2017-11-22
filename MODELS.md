@@ -327,3 +327,32 @@
         Public Property Language As String  
         Public Property Phone As String  
      End Class  
+
+     Public Enum ReservationStatus
+        Unknown = 0  
+        Confirmed = 1  
+        Unconfirmed = 2  
+        Cancelled = 3  
+        NoShow = 4  
+        Deleted = 5  
+        ConfirmedButNotPaid = 6  
+        UnconfirmedAndNotPaid = 7  
+     End Enum  
+
+     Public Class BookingRequest  
+        Public Property Reference As QuoteReference  
+        Public Property ClientID As Int32  
+        Public Property Language As String  
+        Public Property UserID As Int32  
+        Public Property DriverID As Int32  
+        Public Property InsuranceRequired As Boolean  
+        Public Property UserNotes As String  
+        Public Property FlightNumber As String  
+        Public Property CouponCode As String  
+        Public Property Equipments As List(Of String)  
+        Public Property ConsumerIP As String  
+        Public Property LengthOfRental As Int32  
+        Public Property VLogWebSessionID As String 'Rent.it internal use  
+        Public Property SystemNotes As String 'Rent.it internal use  
+   End Class  
+
