@@ -39,8 +39,9 @@ The features currently present on the system are the following:
 * [[User Create|User-Create]]
 * [[User Update|User-Update]]
 * [[User Send Password|User-Send-Password]]
-* [[Driver Load|Driver-Load]]
 * [[Driver Load Last|Driver-Load-Last]]
+* [[Driver Load by User|Driver-Load-by-User]]
+* [[Driver Load|Driver-Load]]
 * [[Driver Create|Driver-Create]]
 
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
