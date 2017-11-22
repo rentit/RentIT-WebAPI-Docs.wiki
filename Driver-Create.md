@@ -1,6 +1,7 @@
 Required parameter  
 * **ClientId**  _identification code assigned to the partner_
 * **APIKey**  _public key assigned to the partner_
+* **AuthToken**  _customer AuthToken (see [[User Authenticate|User-Authenticate]])_
 * **Driver**  _Driver object (see [[MODELS|MODELS]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Drivers/Create/  
