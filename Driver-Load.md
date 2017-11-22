@@ -6,7 +6,7 @@ Required parameter
 * **DriverID**  _Driver ID_
 
 Endpoint: https://webapi.rent.it/api-ri/Drivers/Load/  
-Usage example:  <https://webapi.rent.it/api-ri/Drivers/Load/?ClientId=12&APIKey=InsertAPIKeyHere&UserID=0&DriverID=0>
+Usage example:  <https://webapi.rent.it/api-ri/Drivers/Load/?ClientId=12&APIKey=InsertAPIKeyHere&UserID=0&AuthToken=AuthToken&DriverID=0>
 
 Returns **Driver** (see [[MODELS|MODELS]])  
 
