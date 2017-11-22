@@ -44,6 +44,14 @@ The features currently present on the system are the following:
 * [[Driver Load|Driver-Load]]
 * [[Driver Create|Driver-Create]]
 
+> Bookings
+* [[Booking Create|Booking-Create]]
+* [[Booking Load|Booking-Load]]
+* [[Booking Load By User|Booking-Load-By-User]]
+* [[Booking Status|Booking-Status]]
+* [[Booking Cancel|Booking-Cancel]]
+
+
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
 In case of errors the description of the errors found will be returned as Http Response Exception.
