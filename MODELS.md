@@ -339,6 +339,21 @@
         UnconfirmedAndNotPaid = 7  
      End Enum  
 
+     Public Class BookingList
+        Public Property BookingID As Int32  
+        Public Property BookingCheckCode As String  
+        Public Property BookingEngine As String  
+        Public Property BookingStatus As ReservationStatus  
+        Public Property ConfirmationNumber As String  
+        Public Property BookingDate As Date  
+        Public Property PickUpOfficeName As String  
+        Public Property PickUpDate As Date  
+        Public Property DropOffOfficeName As String  
+        Public Property DropOffDate As Date  
+        Public Property SupplierName As String  
+        Public Property InsuranceRequired As Boolean  
+     End Class
+
      Public Class BookingRequest  
         Public Property Reference As QuoteReference  
         Public Property ClientID As Int32  
@@ -355,21 +370,6 @@
         Public Property VLogWebSessionID As String 'Rent.it internal use  
         Public Property SystemNotes As String 'Rent.it internal use  
      End Class  
-
-     Public Class BookingList
-        Public Property BookingID As Int32  
-        Public Property BookingCheckCode As String  
-        Public Property BookingEngine As String  
-        Public Property BookingStatus As ReservationStatus  
-        Public Property ConfirmationNumber As String  
-        Public Property BookingDate As Date  
-        Public Property PickUpOfficeName As String  
-        Public Property PickUpDate As Date  
-        Public Property DropOffOfficeName As String  
-        Public Property DropOffDate As Date  
-        Public Property SupplierName As String  
-        Public Property InsuranceRequired As Boolean  
-     End Class
 
      Public Class BookingResponse  
         Public Property Reference As QuoteReference  
