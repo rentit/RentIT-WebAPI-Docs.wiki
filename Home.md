@@ -1,14 +1,14 @@
 Welcome to the RentIT-WebAPI-Docs wiki.  
 
-Revision: **0.11.22 [BETA]**  
-Date: **2017-11-22**  
+Revision: **01.01.03 [RC]**  
+Date: **2018-01-03**  
 Author: **Antonello Franzil**  
 
 The Web API allows to have the information for availability and reservation in a flexible and interoperable format.
 
 With these features it is easy to integrate the data supplied by Rent.it on your own website, in order to personalize them with your personal look and feel and always under your own URL.
 
-For every connection you need a ClientId and APIKey, provided by out IT team.
+For every connection you need a ClientId and APIKey, provided by out IT team.  
 
 The features currently included on the system are the following:  
 
