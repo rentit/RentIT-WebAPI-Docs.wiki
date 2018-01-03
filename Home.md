@@ -8,7 +8,9 @@ The Web API allows to have the information for availability and reservation in a
 
 With these features it is easy to integrate the data supplied by Rent.it on your own website, in order to personalize them with your personal look and feel and always under your own URL.
 
-The features currently present on the system are the following:  
+For every connection you need a ClientId and APIKey, provided by out IT team.
+
+The features currently included on the system are the following:  
 
 > General
 * [[Currencies List|Currencies-List]]
@@ -48,10 +50,11 @@ The features currently present on the system are the following:
 * [[Booking Create|Booking-Create]]
 * [[Booking Load|Booking-Load]]
 * [[Booking Load By User|Booking-Load-By-User]]
+* [[Booking List By User|Booking-List-By-User]]
 * [[Booking Status|Booking-Status]]
 * [[Booking Cancel|Booking-Cancel]]
 
 
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
-In case of errors the description of the errors found will be returned as Http Response Exception.
+In case of errors the description of the errors will be returned as Http Response Exception.
