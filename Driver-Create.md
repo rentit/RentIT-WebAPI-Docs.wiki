@@ -5,7 +5,8 @@ Required parameter
 * **Driver**  _Driver object (see [[MODELS|MODELS]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Drivers/Create/  
-Usage example: require Http POST  
+Usage example: <https://webapi.rent.it/api-ri/Drivers/Create/?ClientId=12&APIKey=InsertAPIKeyHere&AuthToken=AuthToken>  
+**Driver** require Http POST  
 
 Returns **Integer** new Driver ID  
 
