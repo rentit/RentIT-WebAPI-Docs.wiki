@@ -6,7 +6,8 @@ Required parameter
 * **User**  _User object (see [[MODELS|MODELS]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Users/Update/  
-Usage example: require Http POST  
+Usage example: <https://webapi.rent.it/api-ri/Update/Create/?ClientId=12&APIKey=InsertAPIKeyHere&ConsumerIP=127.0.0.1&AuthToken=AuthToken>  
+**User** require Http POST  
 
 Returns **Integer** rows affected  
 
