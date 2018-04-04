@@ -5,7 +5,8 @@ Required parameter
 * **User**  _User object (see [[MODELS|MODELS]])_
 
 Endpoint: https://webapi.rent.it/api-ri/Users/Create/  
-Usage example: require Http POST  
+Usage example: <https://webapi.rent.it/api-ri/Users/Create/?ClientId=12&APIKey=InsertAPIKeyHere&ConsumerIP=127.0.0.1>  
+**User** require Http POST  
 
 Returns **Integer** new User ID  
 
