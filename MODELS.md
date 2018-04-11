@@ -307,6 +307,8 @@
         Public Property Phone As String  
         Public Property Active As Boolean  
         Public Property Type As AccountType  
+        Public Property UserCreateSetPassword As Boolean  
+        Public Property UserCreatePassword As String  
      End Class  
 
      Public Enum AccountType
