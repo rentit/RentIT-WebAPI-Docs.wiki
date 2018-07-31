@@ -222,6 +222,7 @@
         Public Property PrepaidCardAccepted As Boolean  
         Public Property LogoUrl As String  
         Public Property Reviews As Reviews  
+        Public Property AcceptedPaymentType As List(Of PaymentType)
      End Class  
 
      Public Class Reviews  
