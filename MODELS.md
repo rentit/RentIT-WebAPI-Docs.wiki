@@ -434,3 +434,23 @@
         Public Property TermsURL As String  
         Public Property VoucherURL As String  
      End Class  
+
+     Public Class PaymentType  
+        Public Property Code As String  
+        Public Property Name As String  
+        Public Property IsDefault As Boolean  
+        Public Property Group As PaymentTypeGroup  
+        Public Property Active As Boolean  
+        Public Property SupplierID As Int32  
+        Public Property InsuranceRequired As Boolean  
+     End Class  
+
+     Public Enum PaymentTypeGroup  
+        Unknown = 0  
+        CreditCard = 1  
+        DebitCard = 2  
+        ElectronicCard = 3  
+        Cash = 4  
+        Cheque = 5  
+        Bancomat = 6  
+     End Enum
