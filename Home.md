@@ -1,4 +1,5 @@
-Welcome to the RentIT-WebAPI-Docs wiki.  
+## Welcome to the RentIT-WebAPI-Docs wiki.  
+### See [[What's New|What's-New]] for updates recap  
 
 Revision: **01.02.01**  
 Date: **2018-07-30**  
