@@ -11,6 +11,10 @@ With these features it is easy to integrate the data supplied by Rent.it on your
 
 For every connection you need a ClientId and APIKey, provided by our IT team.  
 
+PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
+
+In case of errors the description of the errors will be returned as Http Response Exception.
+
 The features currently included on the system are the following:  
 
 > General
@@ -55,8 +59,3 @@ The features currently included on the system are the following:
 * [[Booking List By User|Booking-List-By-User]]
 * [[Booking Status|Booking-Status]]
 * [[Booking Cancel|Booking-Cancel]]
-
-
-PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
-
-In case of errors the description of the errors will be returned as Http Response Exception.
