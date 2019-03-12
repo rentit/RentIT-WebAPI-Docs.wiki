@@ -33,8 +33,9 @@ The features currently included on the system are the following:
 * [[Location Details|Location-Details]]
 
 > Quotes
-* [[Quote Create|Quote-Create]]
 * [[Quote Create And Load|Quote-Create-And-Load]]
+* [[Quote Create|Quote-Create]]
+* [[Quote Create By IATA|Quote-Create-by-IATA]]
 * [[Quote Load|Quote-Load]]
 * [[Quote Load Single Rate|Quote-Load-Single-Rate]]
 * [[Quote Check|Quote-Check]]
