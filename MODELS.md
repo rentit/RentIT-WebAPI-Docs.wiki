@@ -146,6 +146,11 @@
         Public Property OfficeTypeName As String  
         Public Property Name As String  
         Public Property Info As String  
+        Public Property Code As String  
+        Public Property Phone As String  
+        Public Property Mobile As String  
+        Public Property Email As String  
+        Public Property AtAirport As Boolean  
      End Class  
 
      Public Enum UfficioIndirizzoTipo  //OfficeType
