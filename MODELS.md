@@ -315,6 +315,8 @@
         Public Property Type As AccountType  
         Public Property UserCreateSetPassword As Boolean  
         Public Property UserCreatePassword As String  
+        Public Property EmailPEC As String  
+        Public Property SDIAccountCode As String  
      End Class  
 
      Public Enum AccountType
