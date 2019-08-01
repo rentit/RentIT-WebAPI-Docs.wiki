@@ -1,3 +1,6 @@
+### Version 01.02.06 - 2019/08/01
+[[Models|Models]] Add properties `EmailPEC`,`SDIAccountCode` to `User` 
+
 ### Version 01.02.05 - 2019/03/20
 [[Models|Models]] Add properties `Phone`,`Mobile`,`Email`,`AtAirport` to `Office` 
 
