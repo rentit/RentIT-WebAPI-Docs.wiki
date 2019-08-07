@@ -1,3 +1,6 @@
+### Version 01.02.07 - 2018/08/07
+[[Models|Models]] updated: Add class `AuthRequest` - Add class `AuthData`  
+
 ### Version 01.02.06 - 2019/08/01
 [[Models|Models]] Add properties `EmailPEC`,`SDIAccountCode` to `User` 
 
