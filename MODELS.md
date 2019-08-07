@@ -461,4 +461,17 @@
         Cash = 4  
         Cheque = 5  
         Bancomat = 6  
-     End Enum
+     End Enum  
+
+     Public Class AuthRequest  
+        Public Property Username As String  
+        Public Property Password As String  
+        Public Property DeviceID As String  
+     End Class 
+
+     Public Class AuthData  
+        Public Property UserID As Int32  
+        Public Property AuthToken As String  
+        Public Property DeviceID As String  
+     End Class 
+
