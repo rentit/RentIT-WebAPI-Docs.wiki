@@ -317,6 +317,7 @@
         Public Property UserCreatePassword As String  
         Public Property EmailPEC As String  
         Public Property SDIAccountCode As String  
+        Public Property AuthData as AuthData
      End Class  
 
      Public Enum AccountType
