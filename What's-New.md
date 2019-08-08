@@ -1,3 +1,6 @@
+### Version 01.02.08 - 2019/08/08
+[[Models|Models]] Add property `AuthData` to `User`  
+
 ### Version 01.02.07 - 2019/08/07
 [[Models|Models]] updated: Add class `AuthRequest` - Add class `AuthData`  
 
