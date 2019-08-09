@@ -1,3 +1,6 @@
+### Version 01.02.09 - 2019/08/09
+[[User GetAuthData|User-GetAuthData]] Added method, replaces **User Authenticate [DEPRECATED]**   
+
 ### Version 01.02.08 - 2019/08/08
 [[Models|Models]] Add property `AuthData` to `User`  
 
