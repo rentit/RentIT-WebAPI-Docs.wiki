@@ -42,7 +42,7 @@ The features currently included on the system are the following:
 * [[Supplier Rating|Supplier-Rating]]
 
 > Users and Drivers
-* [[User Authenticate|User-Authenticate]]
+* **[[User GetAuthData|User-GetAuthData]] (replaces [[User Authenticate|User-Authenticate]] DEPRECATED**)
 * [[User Load|User-Load]]
 * [[User Send Password|User-Send-Password]]
 * [[User Email Exist|User-Email-Exist]]
