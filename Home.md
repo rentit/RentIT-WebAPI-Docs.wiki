@@ -1,8 +1,8 @@
 ## Welcome to the RentIT-WebAPI-Docs wiki.  
 ### See [[What's New|What's-New]] for updates recap  
 
-Revision: **01.02.09**  
-Date: **2019-08-09**  
+Revision: **01.02.11**  
+Date: **2019-10-15**  
 Author: **Antonello Franzil**  
 
 The Web API allows to have the information for availability and reservation in a flexible and interoperable format.
@@ -42,12 +42,12 @@ The features currently included on the system are the following:
 * [[Supplier Rating|Supplier-Rating]]
 
 > Users and Drivers
-* **[[User GetAuthData|User-GetAuthData]] (replaces [[User Authenticate|User-Authenticate]] DEPRECATED**)
-* [[User Load|User-Load]]
+* **[[User GetAuthData|User-GetAuthData]] (replaces User Authenticate DEPRECATED**)
+* **[[User LoadUser|User-LoadUser]] (replaces User Load DEPRECATED**)
 * [[User Send Password|User-Send-Password]]
 * [[User Email Exist|User-Email-Exist]]
 * [[User Create|User-Create]]
-* [[User Update|User-Update]]
+* **[[User UpdateUser|User-UpdateUser]] (replaces User Update DEPRECATED**)
 * [[Driver Load Last|Driver-Load-Last]]
 * [[Driver Load by User|Driver-Load-by-User]]
 * [[Driver Load|Driver-Load]]
