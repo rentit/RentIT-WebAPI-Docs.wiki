@@ -18,25 +18,31 @@
 [[Models|Models]] Add property `AuthData` to `User`  
 
 ### Version 01.02.07 - 2019/08/07
-[[Models|Models]] updated: Add class `AuthRequest` - Add class `AuthData`  
+[[Models|Models]] Add class `AuthRequest`  
+[[Models|Models]] Add class `AuthData`  
 
 ### Version 01.02.06 - 2019/08/01
-[[Models|Models]] Add properties `EmailPEC`,`SDIAccountCode` to `User` 
+[[Models|Models]] Add property `EmailPEC` to `User`  
+[[Models|Models]] Add property `SDIAccountCode` to `User`  
 
 ### Version 01.02.05 - 2019/03/20
-[[Models|Models]] Add properties `Phone`,`Mobile`,`Email`,`AtAirport` to `Office` 
+[[Models|Models]] Add properties `Phone` to `Office`  
+[[Models|Models]] Add properties `Mobile` to `Office`  
+[[Models|Models]] Add properties `Email` to `Office`  
+[[Models|Models]] Add properties `AtAirport` to `Office`  
 
 ### Version 01.02.04 - 2019/03/12
-[[Quote Create By IATA|Quote-Create-by-IATA]] Added feature 
+[[Quote Create By IATA|Quote-Create-by-IATA]] Added feature  
 
 ### Version 01.02.03 - 2018/08/28
-Feature `Driver Create (using UserID)` is not longer available 
+Feature `Driver Create (using UserID)` is not longer available  
 
 ### Version 01.02.02 - 2018/08/03
 [[User Email Exist|User-Email-Exist]] Added feature 
 
 ### Version 01.02.01 - 2018/07/30
-[[Models|Models]] updated: Add class `PaymentType` - Add enum `PaymentTypeGroup`  
-Add property `AcceptedPaymentType` to `SupplierClass`  
+[[Models|Models]] Add class `PaymentType`  
+[[Models|Models]] Add enum `PaymentTypeGroup`  
+[[Models|Models]] Add property `AcceptedPaymentType` to `SupplierClass`  
 Starting today every **Quote** return a list of PaymentType in `Supplier.AcceptedPaymentType`
 
