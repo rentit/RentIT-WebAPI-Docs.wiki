@@ -7,7 +7,7 @@ Required parameter
 Endpoint: https://webapi.rent.it/api-ri/Users/UpdateUser/  
 Usage example:  <https://webapi.rent.it/api-ri/Users/UpdateUser/?ClientId=12&APIKey=InsertAPIKeyHere&ConsumerIP=127.0.0.1>  
 
-**RemoteUser** require Http POST - **AuthData is mandatory**  
+**RemoteUser** require Http POST - **AuthData property is mandatory**  
 
 Returns **Integer** rows affected  
 
