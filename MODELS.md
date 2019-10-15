@@ -442,6 +442,10 @@
         Public Property OptionalsNotIncludedInPrice As Boolean  
         Public Property TermsURL As String  
         Public Property VoucherURL As String  
+        Public Property OriginalStatus As RateStatus  
+        Public Property SystemCreditCardCharge As AmountClass  
+        Public Property Invoices As List(Of Invoice)  
+        Public Property InsuranceCertificateUrl As String  
      End Class  
 
      Public Class PaymentType  
@@ -464,15 +468,25 @@
         Bancomat = 6  
      End Enum  
 
+     Public Class Invoice  
+        Public Property Currency As String  
+        Public Property Amount As Double  
+        Public Property ID As Integer  
+        Public Property UniqueID As String  
+        Public Property Date As DateTime  
+        Public Property Number As String  
+        Public Property InvoiceUrl As String  
+     End Class  
+
      Public Class AuthRequest  
         Public Property Username As String  
         Public Property Password As String  
         Public Property DeviceID As String  
-     End Class 
+     End Class  
 
      Public Class AuthData  
-        Public Property UserID As Int32  
+        Public Property UserID As Integer  
         Public Property AuthToken As String  
         Public Property DeviceID As String  
-     End Class 
+     End Class  
 
