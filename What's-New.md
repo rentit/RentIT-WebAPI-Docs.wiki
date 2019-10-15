@@ -1,3 +1,10 @@
+### Version 01.02.12- 2019/10/15
+[[Models|Models]] Add property `OriginalStatus` to `BookingAdditionalInfo`  
+[[Models|Models]] Add property `SystemCreditCardCharge` to `BookingAdditionalInfo`  
+[[Models|Models]] Add property `Invoices` to `BookingAdditionalInfo`  
+[[Models|Models]] Add property `InsuranceCertificateUrl` to `BookingAdditionalInfo`  
+[[Models|Models]] Add class `Invoice`  
+
 ### Version 01.02.11 - 2019/10/15
 [[User UpdateUser|User-UpdateUser]] Added method, replaces **User Update [DEPRECATED]**   
 
