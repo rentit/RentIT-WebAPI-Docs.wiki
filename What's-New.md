@@ -1,3 +1,6 @@
+### Version 01.02.10 - 2019/10/15
+[[User LoadUser|User-LoadUser]] Added method, replaces **User Load [DEPRECATED]**   
+
 ### Version 01.02.09 - 2019/08/09
 [[User GetAuthData|User-GetAuthData]] Added method, replaces **User Authenticate [DEPRECATED]**   
 
