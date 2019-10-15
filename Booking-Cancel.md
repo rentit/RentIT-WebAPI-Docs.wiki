@@ -2,7 +2,7 @@ Required parameter
 * **ClientId**  _identification code assigned to the partner_
 * **APIKey**  _public key assigned to the partner_
 * **UserID**  _User ID_
-* **AuthToken**  _customer AuthToken (see [[User Authenticate|User-Authenticate]])_
+* **AuthToken**  _customer AuthToken (see [[User GetAuthData|User-GetAuthData]])_
 * **ConsumerIP**  _Consumer IP_
 * **{BookingEngine}**  _Booking Engine_
 * **{BookingID}**  _Booking ID_
