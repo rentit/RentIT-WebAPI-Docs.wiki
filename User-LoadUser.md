@@ -9,7 +9,7 @@ Usage example:  <https://webapi.rent.it/api-ri/Users/LoadUser/?ClientId=12&APIKe
 
 **AuthData** require Http POST  
 
-Returns **User** (see [[MODELS|MODELS]])  
+Returns **User** object (see [[MODELS|MODELS]])  
 
 **Errors**  
 >HttpStatus **400** | **Client Authentication Error**  
