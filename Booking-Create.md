@@ -1,7 +1,7 @@
 Required parameter  
 * **ClientId**  _identification code assigned to the partner_
 * **APIKey**  _public key assigned to the partner_
-* **AuthToken**  _customer AuthToken (see [[User Authenticate|User-Authenticate]])_
+* **AuthToken**  _customer AuthToken (see [[User GetAuthData|User-GetAuthData]])_
 * **WSRequest**  _BookingRequest object (see [[MODELS|MODELS]])_
 
 
