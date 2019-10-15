@@ -12,5 +12,5 @@ Returns **AuthData** AuthData object (see [[MODELS|MODELS]])
 
 **Errors**  
 >HttpStatus **400** | **Client Authentication Error**  
->HttpStatus **400** | **AuthData Is Nothing**  
+>HttpStatus **400** | **AuthRequest Is Nothing**  
 >**Empty Properties** | **User Authentication Error**
