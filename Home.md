@@ -1,7 +1,7 @@
 ## Welcome to the RentIT-WebAPI-Docs wiki.  
 ### See [[What's New|What's-New]] for updates recap  
 
-Revision: **01.02.11**  
+Revision: **01.02.12**  
 Date: **2019-10-15**  
 Author: **Antonello Franzil**  
 
