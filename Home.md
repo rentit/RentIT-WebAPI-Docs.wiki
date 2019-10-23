@@ -13,6 +13,8 @@ For every connection you need a ClientId and APIKey, provided by our IT team.
 
 PLEASE NOTE: countries and locations showed in the Web API are those enabled for the partner website and not the global of the Rent.it system.
 
+### **Caution! Please serialize all DateTimes as UTC dates**
+
 In case of errors the description of the errors will be returned as Http Response Exception.
 
 The features currently included on the system are the following:  
