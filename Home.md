@@ -1,8 +1,8 @@
 ## Welcome to the RentIT-WebAPI-Docs wiki.  
 ### See [[What's New|What's-New]] for updates recap  
 
-Revision: **01.02.12**  
-Date: **2019-10-15**  
+Revision: **01.02.13**  
+Date: **2019-10-31**  
 Author: **Antonello Franzil**  
 
 The Web API allows to have the information for availability and reservation in a flexible and interoperable format.
