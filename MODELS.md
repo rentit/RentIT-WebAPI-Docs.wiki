@@ -446,6 +446,7 @@
         Public Property SystemCreditCardCharge As AmountClass  
         Public Property Invoices As List(Of Invoice)  
         Public Property InsuranceCertificateUrl As String  
+        Public Property OutOfHour As Boolean  
      End Class  
 
      Public Class PaymentType  
