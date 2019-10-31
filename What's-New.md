@@ -1,4 +1,7 @@
-### Version 01.02.12- 2019/10/15
+### Version 01.02.13 - 2019/10/31
+[[Models|Models]] Add property `OutOfHour` to `BookingAdditionalInfo`  
+
+### Version 01.02.12 - 2019/10/15
 [[Models|Models]] Add property `OriginalStatus` to `BookingAdditionalInfo`  
 [[Models|Models]] Add property `SystemCreditCardCharge` to `BookingAdditionalInfo`  
 [[Models|Models]] Add property `Invoices` to `BookingAdditionalInfo`  
