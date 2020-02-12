@@ -375,11 +375,11 @@
         Public Property UserNotes As String  
         Public Property FlightNumber As String  
         Public Property CouponCode As String  
-        Public Property Equipments As List(Of String)  
+        Public Property Equipments As List(Of String)  //List of Optional.SupplierCode
         Public Property ConsumerIP As String  
         Public Property LengthOfRental As Int32  
-        Public Property VLogWebSessionID As String 'Rent.it internal use  
-        Public Property SystemNotes As String 'Rent.it internal use  
+        Public Property VLogWebSessionID As String //Rent.it internal use  
+        Public Property SystemNotes As String //Rent.it internal use  
      End Class  
 
      Public Class BookingResponse  
