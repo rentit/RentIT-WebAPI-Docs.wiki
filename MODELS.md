@@ -399,6 +399,7 @@
         Public Property LengthOfRental As Int32  
         Public Property CreditCardPaymentURL As String  
         Public Property PaypalPaymentURL As String  
+        Public Property StripePaymentURL As String  
         Public Property InsuranceRate As InsuranceRate  
         Public Property AdditionalInfo As BookingAdditionalInfo  
      End Class  
