@@ -1,3 +1,6 @@
+### Version 01.02.14 - 2020/02/26
+[[Models|Models]] Add property `StripePaymentURL` to `BookingResponse`  
+
 ### Version 01.02.13 - 2019/10/31
 [[Models|Models]] Add property `OutOfHour` to `BookingAdditionalInfo`  
 
