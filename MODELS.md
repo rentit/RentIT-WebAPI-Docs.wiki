@@ -73,6 +73,7 @@
         Public Property ShowBrand As Boolean  
         Public Property ShowCoupon As Boolean  
         Public Property NewsletterSubscribe As Boolean  
+        Public Property PaymentGatewayPreferred As PaymentGateway  
      End Class  
 
      Public Class Quote  
@@ -493,3 +494,9 @@
         Public Property DeviceID As String  
      End Class  
 
+     Public Enum PaymentGateway  
+        Unknown = 0  
+        Axerve = 1  
+        Paypal = 2  
+        Stripe = 3  
+     End Enum  
