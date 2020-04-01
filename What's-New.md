@@ -1,3 +1,6 @@
+### Version 01.02.15- 2020/04/01
+[[Models|Models]] Add property `AxervePaymentURL` to `BookingResponse`  
+
 ### Version 01.02.14 - 2020/02/26
 [[Models|Models]] Add property `StripePaymentURL` to `BookingResponse`  
 
