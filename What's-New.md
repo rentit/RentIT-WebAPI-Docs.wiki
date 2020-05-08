@@ -1,3 +1,6 @@
+### Version 01.02.16 - 2020/05/08
+[[Models|Models]] Add property `MapUrl` to `Location`  
+
 ### Version 01.02.15- 2020/04/01
 [[Models|Models]] Add property `AxervePaymentURL` to `BookingResponse`  
 [[Models|Models]] Add enum `PaymentGateway`
