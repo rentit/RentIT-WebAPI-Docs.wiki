@@ -29,6 +29,7 @@
         Public Property Name As String  
         Public Property City As String  
         Public Property IATA As String  
+        Public Property MapUrl As String  
         Public Property Country As New Country  
         Public Property Type As New LocationType  
         Public Property GeoCoordinates As New GeoCoordinatesClass  
