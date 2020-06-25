@@ -1,3 +1,7 @@
+### Version 01.02.17 - 2020/06/25
+[[Models|Models]] Add property `CheckInAvailable` to `SupplierClass`  
+[[Models|Models]] Add property `CheckInUrl` to `SupplierClass`  
+
 ### Version 01.02.16 - 2020/05/08
 [[Models|Models]] Add property `MapUrl` to `Location`  
 
