@@ -230,6 +230,8 @@
         Public Property LogoUrl As String  
         Public Property Reviews As Reviews  
         Public Property AcceptedPaymentType As List(Of PaymentType)
+        Public Property CheckInAvailable As Boolean  
+        Public Property CheckInUrl As String  
      End Class  
 
      Public Class Reviews  
