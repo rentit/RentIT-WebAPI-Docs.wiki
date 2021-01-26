@@ -505,3 +505,24 @@
         Paypal = 2  
         Stripe = 3  
      End Enum  
+
+
+
+***
+
+### REMOVED
+     Public Class RatingAziendaFull  
+        Public Property idAzienda As Integer  
+        Public Property idLocation As Integer  
+        Public Property NumReviews As Integer  
+        Public Property OverallReview As Double  
+        Public Property Answers As List(Of QuestionResponse)  
+     End Class  
+
+### REMOVED
+     Public Class QuestionResponse  
+        Public Property Id As Integer  
+        Public Property Text As String  
+        Public Property SurveyId As Integer  
+        Public Property AverageRating As Double  
+     End Class  
