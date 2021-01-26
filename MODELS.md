@@ -286,19 +286,21 @@
         Public Property AmountTotal As AmountClass  
      End Class  
 
-     Public Class RatingAziendaFull  
-        Public Property idAzienda As Integer  
-        Public Property idLocation As Integer  
+     Public Class Company  
+        Public Property Id As Integer  
+        Public Property Name As String  
+        Public Property UrlLogo As String  
         Public Property NumReviews As Integer  
-        Public Property OverallReview As Double  
-        Public Property Answers As List(Of QuestionResponse)  
+        Public Property OverallRating As Double  
+        Public Property LocationId As Integer  
+        Public Property Answers As List(Of Answer)  
      End Class  
 
-     Public Class QuestionResponse  
-        Public Property Id As Integer  
+     Public Class Answer  
+        Public Property QueryId As Integer  
+        Public Property Rating As Double  
+        Public Property InquiryId As Integer  
         Public Property Text As String  
-        Public Property SurveyId As Integer  
-        Public Property AverageRating As Double  
      End Class  
 
      Public Class User
