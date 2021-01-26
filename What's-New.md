@@ -1,3 +1,10 @@
+### Version 01.02.18 - 2021/01/26
+[[Supplier Rating|Supplier-Rating]] Changed objet type to `Company`  
+[[Models|Models]]  Add class `Company`  
+[[Models|Models]]  Add class `Answer`  
+[[Models|Models]]  Removed class `RatingAziendaFull`  
+[[Models|Models]]  Removed class `Question`  
+
 ### Version 01.02.17 - 2020/06/25
 [[Models|Models]] Add property `CheckInAvailable` to `SupplierClass`  
 [[Models|Models]] Add property `CheckInUrl` to `SupplierClass`  
