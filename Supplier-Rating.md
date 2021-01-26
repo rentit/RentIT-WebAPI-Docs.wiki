@@ -7,7 +7,7 @@ Required parameter
 Endpoint: https://webapi.rent.it/api-ri/Quote/SupplierRating/{SupplierID}/  
 Usage example:  <https://webapi.rent.it/api-ri/Quote/SupplierRating/293/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
 
-Returns **RatingAziendaFull** (see [[MODELS|MODELS]])  
+Returns **Company** (see [[MODELS|MODELS]])  
 
 **Errors**  
 >HttpStatus **400** | **Authentication Error**  
