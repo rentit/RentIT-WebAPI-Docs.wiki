@@ -1,4 +1,5 @@
 ### Version 01.02.18 - 2021/01/26
+[[Supplier Rating|Supplier-Rating]] Changed Endpoint (/SupplierRating/ become /CompanyRating/)  
 [[Supplier Rating|Supplier-Rating]] Changed objet type to `Company`  
 [[Models|Models]]  Add class `Company`  
 [[Models|Models]]  Add class `Answer`  
