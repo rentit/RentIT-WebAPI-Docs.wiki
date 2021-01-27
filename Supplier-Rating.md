@@ -4,8 +4,8 @@ Required parameter
 * **Language**  _used language (see [[Languages List|Languages-List]])_
 * **{SupplierID}** _ID of the Supplier_
 
-Endpoint: https://webapi.rent.it/api-ri/Quote/SupplierRating/{SupplierID}/  
-Usage example:  <https://webapi.rent.it/api-ri/Quote/SupplierRating/293/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
+Endpoint: https://webapi.rent.it/api-ri/Quote/CompanyRating/{SupplierID}/  
+Usage example:  <https://webapi.rent.it/api-ri/Quote/CompanyRating/293/?ClientId=12&APIKey=InsertAPIKeyHere&Language=IT>
 
 Returns **Company** (see [[MODELS|MODELS]])  
 
