@@ -254,6 +254,7 @@
         Public Property EquipmentTypeID As Long  
         Public Property AccountID As Integer  
         Public Property Seller As String  
+        Public Property SellerName As String  
         Public Property Name As String  
         Public Property IsInsurance As Boolean  
         Public Property IsWithExcess As Boolean  
