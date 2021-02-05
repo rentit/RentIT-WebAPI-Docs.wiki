@@ -1,3 +1,6 @@
+### Version 01.02.19 - 2021/02/05
+[[Models|Models]] Add property `SellerName` to `Insurance`  
+
 ### Version 01.02.18 - 2021/01/26
 [[Supplier Rating|Supplier-Rating]] Changed Endpoint (/SupplierRating/ become /CompanyRating/)  
 [[Supplier Rating|Supplier-Rating]] Changed objet type to `Company`  
