@@ -75,6 +75,7 @@
         Public Property ShowCoupon As Boolean  
         Public Property NewsletterSubscribe As Boolean  
         Public Property PaymentGatewayPreferred As PaymentGateway  
+        Public Property DelayedPayment As Boolean  
      End Class  
 
      Public Class Quote  
