@@ -1,3 +1,8 @@
+### Version 01.02.20 - 2021/07/05
+[[Models|Models]] Add enum `VehicleKind`  
+[[Models|Models]] Add property `VehicleCategory` to `Quote`  
+[[Models|Models]] Add property `VehicleKind ` to `BookingList`
+
 ### Version 01.02.19 - 2021/02/05
 [[Models|Models]] Add property `SellerName` to `Insurance`  
 
