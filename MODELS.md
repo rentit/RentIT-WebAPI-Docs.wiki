@@ -373,6 +373,7 @@
         Public Property DropOffDate As Date  
         Public Property SupplierName As String  
         Public Property InsuranceRequired As Boolean  
+        Public Property VehicleKind As VehicleKind  
      End Class
 
      Public Class BookingRequest  
@@ -510,6 +511,14 @@
         Stripe = 3  
      End Enum  
 
+     Public Enum VehicleKind  
+        Unknown = 0  
+        Car = 1 '1 CarSedan in OTA VEC VehicleCategory  
+        Motorcycle = 2 '6 Motorcycle in OTA VEC VehicleCategory  
+        Campervan = 3 '10 Motorhome in OTA VEC VehicleCategory  
+        CommercialVanTruck = 4 '23 CommercialVanTruck in OTA VEC VehicleCategory  
+        LongTermRental = 5 '24 Other in OTA VEC VehicleCategory  
+   End Enum  
 
 
 ***
