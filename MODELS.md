@@ -84,6 +84,7 @@
          Public Property Language As String  
          Public Property LengthOfRental As Integer  
          Public Property TimeTaken As Double  
+         Public Property VehicleCategory As Integer (Value of VehicleKind)  
          Public Property Reference As QuoteReference  
          Public Property ClientConfig As ClientConfig  
          Public Property Driver As QuoteDriver  
@@ -250,7 +251,7 @@
      End Class  
 
      Public Class Insurance  
-        Public Property InsuranceEngine  
+        Public Property Engine As InsuranceEngine  
         Public Property SupplierCode As String  
         Public Property EquipmentTypeID As Long  
         Public Property AccountID As Integer  
@@ -263,6 +264,7 @@
         Public Property IsCanceledExcess As Boolean  
         Public Property IsWithoutExcludedParts As Boolean  
         Public Property TermsUrl As String  
+        Public Property InfoUrl As String  
         Public Property Description As String  
         Public Property AmountBase As AmountClass  
         Public Property AmountCommission As AmountClass  
