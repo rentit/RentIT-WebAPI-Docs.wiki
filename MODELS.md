@@ -115,6 +115,7 @@
         Public Property BookingEngine As String  
         Public Property OneWay As ViaggioALasciare  
         Public Property OutOfHour As Boolean  
+        Public Property YoungDriverPolicy As YoungDriverPolicy  
         Public Property Reference As QuoteReference  
         Public Property BookUrl As String  
         Public Property XmlUrl As String  
@@ -143,6 +144,13 @@
         Incluso = 1  //Included  
         NonIncluso = 2  //Not Included  
         NonDeterminato = 3  //Unknown  
+     End Enum  
+
+     Public Enum YoungDriverPolicy  
+        Unknown = 0  
+        Included = 1  
+        NotIncluded = 2  
+        NotApplicable = 3  
      End Enum  
 
      Public Class Office  
