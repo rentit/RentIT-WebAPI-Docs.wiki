@@ -1,3 +1,7 @@
+### Version 01.02.21 - 2022/01/14
+[[Models|Models]] Add enum `YoungDriverPolicy`  
+[[Models|Models]] Add property `YoungDriverPolicy` to `Rate`
+
 ### Version 01.02.20 - 2021/07/05
 [[Models|Models]] Add enum `VehicleKind`  
 [[Models|Models]] Add property `VehicleCategory` to `Quote`  
