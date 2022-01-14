@@ -1,1 +1,1 @@
-&copy; 1999-2021 [Rent.it Srl](https://www.rent.it/) - VAT IT01390700902 - Rent.it<sup>&reg;</sup> is a registered trademark of Rent.it Srl 
+&copy; 1999-2022 [Rent.it Srl](https://www.rent.it/) - VAT IT01390700902 - Rent.it<sup>&reg;</sup> is a registered trademark of Rent.it Srl 
