@@ -1,3 +1,6 @@
+### Version 01.02.22 - 2022/02/11
+[[Models|Models]] Add value `Carnect` to `PaymentGateway`
+
 ### Version 01.02.21 - 2022/01/14
 [[Models|Models]] Add enum `YoungDriverPolicy`  
 [[Models|Models]] Add property `YoungDriverPolicy` to `Rate`
