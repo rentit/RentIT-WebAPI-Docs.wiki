@@ -517,6 +517,7 @@
         Axerve = 1  
         Paypal = 2  
         Stripe = 3  
+        Carnect = 4  
      End Enum  
 
      Public Enum VehicleKind  
