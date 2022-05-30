@@ -9,7 +9,7 @@ Required parameter
 * **{BookingCheckCode}**  _Booking Check Code_
 
 Endpoint: https://webapi.rent.it/api-ri/Booking/Cancel/{BookingEngine}/{BookingID}/{BookingCheckCode}/  
-Usage example:  <https://webapi.rent.it/api-ri/Booking/Cancel/XX/000000000/XXYYZZ/?ClientId=12&APIKey=InsertAPIKeyHere&ConsumerIP=0.0.0.0&UserID=0&AuthToken=AuthToken>
+Usage example - require Http DELETE:  <https://webapi.rent.it/api-ri/Booking/Cancel/XX/000000000/XXYYZZ/?ClientId=12&APIKey=InsertAPIKeyHere&ConsumerIP=0.0.0.0&UserID=0&AuthToken=AuthToken>
 
 Returns **List(Of Message)** (see [[MODELS|MODELS]])  
 
