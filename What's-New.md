@@ -1,14 +1,14 @@
 ### Version 01.02.23 - 2023/05/31
 [[Models|Models]] Add enum `SeniorDriverPolicy`  
-[[Models|Models]] Add property `OneWayCurrency` to `Rate`
-[[Models|Models]] Add property `OneWayAmount` to `Rate`
-[[Models|Models]] Add property `YoungDriverCurrency` to `Rate`
-[[Models|Models]] Add property `YoungDriverAmount` to `Rate`
-[[Models|Models]] Add property `SeniorDriverPolicy` to `Rate`
-[[Models|Models]] Add property `SeniorDriverCurrency` to `Rate`
-[[Models|Models]] Add property `SeniorDriverAmount` to `Rate`
-[[Models|Models]] Add property `OutOfHourCurrency` to `Rate`
-[[Models|Models]] Add property `OutOfHourAmount` to `Rate`
+[[Models|Models]] Add property `OneWayCurrency` to `Rate`  
+[[Models|Models]] Add property `OneWayAmount` to `Rate`  
+[[Models|Models]] Add property `YoungDriverCurrency` to `Rate`  
+[[Models|Models]] Add property `YoungDriverAmount` to `Rate`  
+[[Models|Models]] Add property `SeniorDriverPolicy` to `Rate`  
+[[Models|Models]] Add property `SeniorDriverCurrency` to `Rate`  
+[[Models|Models]] Add property `SeniorDriverAmount` to `Rate`  
+[[Models|Models]] Add property `OutOfHourCurrency` to `Rate`  
+[[Models|Models]] Add property `OutOfHourAmount` to `Rate`  
 [[Models|Models]] Add property `OutOfHourIncludedInRate` to `Rate`
 
 ### Version 01.02.22 - 2022/02/11
