@@ -114,8 +114,18 @@
         Public Property Timestamp As DateTime
         Public Property BookingEngine As String  
         Public Property OneWay As ViaggioALasciare  
-        Public Property OutOfHour As Boolean  
+        Public Property OneWayCurrency As String  
+        Public Property OneWayAmount As Double  
         Public Property YoungDriverPolicy As YoungDriverPolicy  
+        Public Property YoungDriverCurrency As String  
+        Public Property YoungDriverAmount As Double  
+        Public Property SeniorDriverPolicy As SeniorDriverPolicy  
+        Public Property SeniorDriverCurrency As String  
+        Public Property SeniorDriverAmount As Double  
+        Public Property OutOfHour As Boolean  
+        Public Property OutOfHourCurrency As String  
+        Public Property OutOfHourAmount As Double  
+        Public Property OutOfHourIncludedInRate As Boolean  
         Public Property Reference As QuoteReference  
         Public Property BookUrl As String  
         Public Property XmlUrl As String  
@@ -147,6 +157,13 @@
      End Enum  
 
      Public Enum YoungDriverPolicy  
+        Unknown = 0  
+        Included = 1  
+        NotIncluded = 2  
+        NotApplicable = 3  
+     End Enum  
+
+     Public Enum SeniorDriverPolicy  
         Unknown = 0  
         Included = 1  
         NotIncluded = 2  
