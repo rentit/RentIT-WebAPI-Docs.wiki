@@ -220,6 +220,7 @@
         QuarterToQuarter = 7  
         PrepaidFullToFull = 8  
         PrepaidFullToEmpty = 9  
+        SameSame = 10  
      End Enum  
 
      Public Class AcrissFamily  
