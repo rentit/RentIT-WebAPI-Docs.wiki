@@ -193,6 +193,7 @@
      Public Class VehicleClass
         Public Property Acriss As String  
         Public Property Type As String  
+        Public Property VendorCarType as String  
         Public Property Automatic As Boolean  
         Public Property AC As Boolean  
         Public Property Passengers As Integer  
