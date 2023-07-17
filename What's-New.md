@@ -10,6 +10,7 @@
 [[Models|Models]] Add property `OutOfHourCurrency` to `Rate`  
 [[Models|Models]] Add property `OutOfHourAmount` to `Rate`  
 [[Models|Models]] Add property `OutOfHourIncludedInRate` to `Rate`
+[[Models|Models]] Add property `VendorCarType` to `VehicleClass`
 
 ### Version 01.02.22 - 2022/02/11
 [[Models|Models]] Add value `Carnect` to `PaymentGateway`
