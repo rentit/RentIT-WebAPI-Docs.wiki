@@ -247,6 +247,7 @@
         Public Property ExcessCDW As AmountClass  
         Public Property ExcessTPW As AmountClass  
         Public Property Prepaid As Boolean  
+        Public Property ZeroExcess As Boolean  
         Public Property NetRate As AmountClass  
      End Class  
 
