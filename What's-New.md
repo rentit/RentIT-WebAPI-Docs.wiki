@@ -1,3 +1,6 @@
+### Version 01.02.24 - 2023/08/07
+[[Models|Models]] Add property `ZeroExcess` to `TotalRateClass`
+
 ### Version 01.02.23 - 2023/05/31
 [[Models|Models]] Add enum `SeniorDriverPolicy`  
 [[Models|Models]] Add property `OneWayCurrency` to `Rate`  
