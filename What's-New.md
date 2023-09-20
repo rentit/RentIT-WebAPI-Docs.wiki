@@ -1,3 +1,6 @@
+### Version 01.02.25 - 2023/09/20
+[[Models|Models]] Add property `Code` to `Location`
+
 ### Version 01.02.24 - 2023/08/07
 [[Models|Models]] Add property `ZeroExcess` to `TotalRateClass`
 
