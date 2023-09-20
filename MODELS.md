@@ -26,6 +26,7 @@
 
      Public Class Location  
         Public Property ID As String  
+        Public Property Code As String  
         Public Property Name As String  
         Public Property City As String  
         Public Property IATA As String  
