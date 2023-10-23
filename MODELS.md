@@ -127,6 +127,7 @@
         Public Property OutOfHourCurrency As String  
         Public Property OutOfHourAmount As Double  
         Public Property OutOfHourIncludedInRate As Boolean  
+        Public Property CancelPolicy As CancelPolicyType  
         Public Property Reference As QuoteReference  
         Public Property BookUrl As String  
         Public Property XmlUrl As String  
@@ -548,6 +549,13 @@
         Campervan = 3 '10 Motorhome in OTA VEC VehicleCategory  
         CommercialVanTruck = 4 '23 CommercialVanTruck in OTA VEC VehicleCategory  
         LongTermRental = 5 '24 Other in OTA VEC VehicleCategory  
+     End Enum  
+
+     Public Enum CancelPolicyType  
+        Unknown = 0  
+        PayOnArrival_PartialPaymentNotRefundable = 1  
+        Prepaid_PartialRefundFee20Percent_48HoursFee100Percent = 2  
+        Prepaid_FreeCancel_48HoursFee100Percent = 3  
      End Enum  
 
 
