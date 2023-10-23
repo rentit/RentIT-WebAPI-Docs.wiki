@@ -1,3 +1,6 @@
+### Version 01.02.26 - 2023/10/23
+[[Models|Models]] Add property `CancelPolicy` to `Rate` + new enum `CancelPolicyType`
+
 ### Version 01.02.25 - 2023/09/20
 [[Models|Models]] Add property `Code` to `Location`
 
