@@ -206,6 +206,9 @@
         Public Property RoadTaxIncluded As Boolean  
         Public Property UnlimitedMileage As Boolean  
         Public Property KmsIncluded As Integer  
+        Public Property Electric As Boolean  
+        Public Property ModelGuaranteed As Boolean  
+        Public Property TwoCreditCardRequired As Boolean  
         Public Property FuelPolicy As FuelPolicy  
         Public Property Vehicles As String  
         Public Property PhotoUrl As String  
