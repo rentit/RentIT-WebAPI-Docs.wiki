@@ -1,3 +1,6 @@
+### Version 01.02.27 - 2023/11/03
+[[Models|Models]] Add property `CreationDateUtc` to `QuoteReference`
+
 ### Version 01.02.26 - 2023/10/23
 [[Models|Models]] Add property `CancelPolicy` to `Rate` + new enum `CancelPolicyType`
 
