@@ -59,6 +59,7 @@
         Public Property RateID As String  
         Public Property RateTS As String  
         Public Property RequestID As String  
+        Public Property CreationDateUtc As DateTime  
         Public Property HasErrors As Boolean  
         Public Property ErrorsList As List(Of QuoteError)  
      End Class  
