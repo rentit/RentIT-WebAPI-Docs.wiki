@@ -1,5 +1,8 @@
 ### Version 01.02.27 - 2023/11/03
-[[Models|Models]] Add property `CreationDateUtc` to `QuoteReference`
+[[Models|Models]] Add property `CreationDateUtc` to `QuoteReference`  
+[[Models|Models]] Add property `Electric` to `VehicleClass`  
+[[Models|Models]] Add property `ModelGuaranteed` to `VehicleClass`  
+[[Models|Models]] Add property `TwoCreditCardRequired` to `VehicleClass`
 
 ### Version 01.02.26 - 2023/10/23
 [[Models|Models]] Add property `CancelPolicy` to `Rate` + new enum `CancelPolicyType`
