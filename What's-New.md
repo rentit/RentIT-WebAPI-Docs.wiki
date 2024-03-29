@@ -1,3 +1,6 @@
+### Version 01.02.28 - 2024/03/29
+[[Models|Models]] Add property `CustomerEmail` to `BookingAdditionalInfo`
+
 ### Version 01.02.27 - 2023/11/03
 [[Models|Models]] Add property `CreationDateUtc` to `QuoteReference`  
 [[Models|Models]] Add property `Electric` to `VehicleClass`  
