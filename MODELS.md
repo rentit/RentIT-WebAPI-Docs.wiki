@@ -494,6 +494,7 @@
         Public Property Invoices As List(Of Invoice)  
         Public Property InsuranceCertificateUrl As String  
         Public Property OutOfHour As Boolean  
+        Public Property CustomerEmail As String  
      End Class  
 
      Public Class PaymentType  
