@@ -1,3 +1,6 @@
+### Version 01.02.29 - 2024/07/04
+[[Models|Models]] Add property `CustomerPortal` to `BookingAdditionalInfo`
+
 ### Version 01.02.28 - 2024/03/29
 [[Models|Models]] Add property `CustomerEmail` to `BookingAdditionalInfo`
 
