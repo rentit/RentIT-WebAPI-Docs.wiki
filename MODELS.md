@@ -495,6 +495,7 @@
         Public Property InsuranceCertificateUrl As String  
         Public Property OutOfHour As Boolean  
         Public Property CustomerEmail As String  
+        Public Property CustomerPortal As String  
      End Class  
 
      Public Class PaymentType  
